@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Journey - Quantum Igniters</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background: #000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      border-bottom: 1px solid #222;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      flex-wrap: wrap;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      font-size: 1.6rem;
+      font-weight: bold;
+      color: #ff8000;
+    }
+
+    .nav-logo img {
+      width: 70px;
+      height: 70px;
+      margin-right: 10px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #ff0050;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .hamburger div {
+      width: 22px;
+      height: 2px;
+      background: white;
+    }
+
+    .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 75px;
+    right: 20px;
+    background-color: #111;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  }
+
+  .nav-links a {
+    margin: 10px 0;
+    text-align: right;
+    color: white;
+    text-decoration: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  nav {
+    flex-wrap: nowrap;
+  }
+
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #ff8000;
+    }
+
+    .content-box {
+      background: #111;
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .content-box p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: #ccc;
+    }
+
+    .gallery-container {
+      position: relative;
+      max-width: 1000px;
+      margin: 60px auto;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      aspect-ratio: 16 / 9;
+      background: black;
+    }
+
+    .gallery-slider {
+      display: flex;
+      height: 100%;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .gallery-slide {
+      min-width: 100%;
+      height: 100%;
+    }
+
+    .gallery-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: black;
+    }
+
+    .gallery-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(0, 0, 0, 0.5);
+      border: none;
+      color: white;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 2rem;
+      z-index: 10;
+    }
+
+    .gallery-arrow.left {
+      left: 10px;
+    }
+
+    .gallery-arrow.right {
+      right: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #666;
+      background: #0a0a0a;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">
+      <img src="Logo.png" alt="Logo">
+      Quantum Igniters
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html#about">About Us</a>
+    <a href="index.html#team">Our Team</a>
+    <a href="index.html#awards">Awards</a>
+    <a href="index.html#contact">Contact Us</a>
+    <a href="journey.html">Our Journey</a>
+    <a href="journey.html#outreach">Outreach</a>
+    <a href="index.html#sponsors">Sponsors</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Our Journey</h1>
+  </header>
+
+  <div class="content-box">
+    <p>
+      We started our robotics journey as a rookie FLL team in 2019 and continued to compete for 4 seasons. Throughout this journey, we gained valuable knowledge, skills, and experiences. Over the years, we won various awards and recognitions. In our final FLL season, we won the State Championship and qualified for the WORLD Championship in Houston. With that experience and our growing passion for STEM and robotics, we were inspired to continue into the next level: FTC.
+    </p>
+    <p>
+      Our journey as Quantum Igniters began with a shared passion for robotics and a desire to make a difference. From designing our first prototype to competing at qualifiers, we’ve grown not just as engineers but as a team. Through outreach events, late-night build sessions, and countless challenges, we’ve learned to innovate, adapt, and support one another. As a nonprofit under <strong>G-neus Robotics</strong>, our impact goes beyond the game field—we’re committed to inspiring the next generation through STEM education and community initiatives.
+    </p>
+  </div>
+
+  <!-- Gallery Title -->
+  <section>
+    <h2 style="text-align:center; font-size:2.4rem; color:#ff8000; margin-top:60px;">Picture Gallery</h2>
+  </section>
+
+  <!-- Gallery Section -->
+  <div class="gallery-container">
+    <div class="gallery-slider" id="slider">
+      <div class="gallery-slide"><img src="jump.jpg" alt="Work Session"></div>
+      <div class="gallery-slide"><img src="DSC_0605 (1) (1).jpg" alt="Building"></div>
+      <div class="gallery-slide"><img src="intake.jpg" alt="Practice"></div>
+      <div class="gallery-slide"><img src="driving.jpg" alt="Fixing the Bot"></div>
+      <div class="gallery-slide"><img src="inspire.jpg" alt="Team Tour"></div>
+      <div class="gallery-slide"><img src="award.jpg" alt="Planning"></div>
+      <div class="gallery-slide"><img src="drive.jpg" alt="Planning"></div>
+      <div class="gallery-slide"><img src="buildin.jpg" alt="Planning"></div>
+    </div>
+    <button class="gallery-arrow left" onclick="prevSlide()">❮</button>
+    <button class="gallery-arrow right" onclick="nextSlide()">❯</button>
+  </div>
+
+  <!-- Outreach Section -->
+  <section id="outreach" style="background-color: #1a1a1a; padding: 60px 20px;">
+    <h2 style="text-align:center; font-size:2.4rem; color:#ff8000; margin-bottom:40px;">Community Outreach</h2>
+    <div style="max-width: 1100px; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+      <div style="background:#111; padding: 20px; border-radius: 15px; box-shadow: 0 0 10px rgba(0,0,0,0.4);">
+        <img src="Teach.jpg" alt="THOR Outreach" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px;">
+        <p style="color: #ccc;">Outreach at Urbandale Library</p>
+      </div>
+      <div style="background:#111; padding: 20px; border-radius: 15px; box-shadow: 0 0 10px rgba(0,0,0,0.4);">
+        <img src="talking.jpg" alt="Aztechs Outreach" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px;">
+        <p style="color: #ccc;">Outreach</p>
+      </div>
+      <div style="background:#111; padding: 20px; border-radius: 15px; box-shadow: 0 0 10px rgba(0,0,0,0.4);">
+        <img src="telugu.jpg" alt="Circut Outreach" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px;">
+        <p style="color: #ccc;">Outreach Des Moines Telugu Association Picnic</p>
+      </div>
+      <div style="background:#111; padding: 20px; border-radius: 15px; box-shadow: 0 0 10px rgba(0,0,0,0.4);">
+        <img src="bee.jpg" alt="FLL Mentoring" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px;">
+        <p style="color: #ccc;">Outreach with Pervirill's Apiary</p>
+      </div>
+      <div style="background:#111; padding: 20px; border-radius: 15px; box-shadow: 0 0 10px rgba(0,0,0,0.4);">
+        <img src="camp.jpg" alt="COMING SOON!!!" style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 10px;">
+        <p style="color: #ccc;">Hosted FTC Camp from July 27th to the 31st with over 30 students in attendance</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Quantum Igniters FTC #25957. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+
+    const slider = document.getElementById('slider');
+    const slides = document.querySelectorAll('.gallery-slide');
+    let index = 0;
+
+    function showSlide(i) {
+      if (i >= slides.length) index = 0;
+      if (i < 0) index = slides.length - 1;
+      slider.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    function nextSlide() {
+      index++;
+      showSlide(index);
+    }
+
+    function prevSlide() {
+      index--;
+      showSlide(index);
+    }
+
+    setInterval(() => {
+      nextSlide();
+    }, 8000);
+  </script>
+</body>
+</html>
